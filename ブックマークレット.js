@@ -1,0 +1,1 @@
+javascript:(function(){fetch('https://raw.githubusercontent.com/chiFUK77W/RJTT-RJFF/main/main.js').then(r=>r.text()).then(code=>{const s=document.createElement('script');s.textContent=code;document.head.appendChild(s);}).catch(e=>console.error('Failed to load RJTT-RJFF mod:',e));})();
